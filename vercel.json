@@ -22,27 +22,27 @@
     {
       "source": "/portal",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/admin",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/blog/:path*",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/careers/:path*",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/verify/:path*",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     }
   ],
   "headers": [
